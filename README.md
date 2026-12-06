@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/akashgtub/Leetcode_Learning/tree/master/0735-asteroid-collision) |
+| [2097-valid-arrangement-of-pairs](https://github.com/akashgtub/Leetcode_Learning/tree/master/2097-valid-arrangement-of-pairs) |
 ## Stack
 |  |
 | ------- |
@@ -20,4 +21,24 @@
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/akashgtub/Leetcode_Learning/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Depth-First Search
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/akashgtub/Leetcode_Learning/tree/master/2097-valid-arrangement-of-pairs) |
+## Graph Theory
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/akashgtub/Leetcode_Learning/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/akashgtub/Leetcode_Learning/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/akashgtub/Leetcode_Learning/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/akashgtub/Leetcode_Learning/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
