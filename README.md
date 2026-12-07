@@ -41,4 +41,20 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/akashgtub/Leetcode_Learning/tree/master/2097-valid-arrangement-of-pairs) |
+## Hash Table
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/akashgtub/Leetcode_Learning/tree/master/0146-lru-cache) |
+## Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/akashgtub/Leetcode_Learning/tree/master/0146-lru-cache) |
+## Design
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/akashgtub/Leetcode_Learning/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/akashgtub/Leetcode_Learning/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
