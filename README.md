@@ -7,6 +7,7 @@
 | ------- |
 | [0735-asteroid-collision](https://github.com/akashgtub/Leetcode_Learning/tree/master/0735-asteroid-collision) |
 | [2097-valid-arrangement-of-pairs](https://github.com/akashgtub/Leetcode_Learning/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/akashgtub/Leetcode_Learning/tree/master/2256-minimum-average-difference) |
 ## Stack
 |  |
 | ------- |
@@ -57,4 +58,8 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/akashgtub/Leetcode_Learning/tree/master/0146-lru-cache) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/akashgtub/Leetcode_Learning/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
