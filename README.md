@@ -8,6 +8,7 @@
 | [0735-asteroid-collision](https://github.com/akashgtub/Leetcode_Learning/tree/master/0735-asteroid-collision) |
 | [2097-valid-arrangement-of-pairs](https://github.com/akashgtub/Leetcode_Learning/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/akashgtub/Leetcode_Learning/tree/master/2256-minimum-average-difference) |
+| [2388-replace-elements-in-an-array](https://github.com/akashgtub/Leetcode_Learning/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/akashgtub/Leetcode_Learning/tree/master/2393-match-substring-after-replacement) |
 ## Stack
 |  |
@@ -18,6 +19,7 @@
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/akashgtub/Leetcode_Learning/tree/master/0735-asteroid-collision) |
+| [2388-replace-elements-in-an-array](https://github.com/akashgtub/Leetcode_Learning/tree/master/2388-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/akashgtub/Leetcode_Learning/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## String
 |  |
@@ -48,6 +50,7 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/akashgtub/Leetcode_Learning/tree/master/0146-lru-cache) |
+| [2388-replace-elements-in-an-array](https://github.com/akashgtub/Leetcode_Learning/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/akashgtub/Leetcode_Learning/tree/master/2393-match-substring-after-replacement) |
 ## Linked List
 |  |
