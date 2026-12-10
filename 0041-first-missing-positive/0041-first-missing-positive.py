@@ -3,7 +3,7 @@ class Solution:
         l=set()
         for n in nums:
             l.add(n)
-        for i in range(1,10000000):
+        for i in range(1,len(nums)+2):
             if i not in l:
                 return i
         return -1
